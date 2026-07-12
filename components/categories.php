@@ -1,6 +1,6 @@
 <?php
 /**
- * UrbanNutMix – Shop by Dryfruits – Category Slider Component
+ * Jai Bhim Products – Shop by Dryfruits – Category Slider Component
  */
 
 if (!defined('BASE_URL')) {

@@ -1,20 +1,20 @@
 <?php
 /**
- * UrbanNutMix - Premium Banner Hero Slider (Slides only)
+ * Jai Bhim Products - Premium Banner Hero Slider (Slides only)
  */
 
 $slides = [
     [
         'image' => 'assets/images/hero-banners/hero-banner-1.png',
-        'alt'   => 'UrbanNutMix Roasted Makhana Banner'
+        'alt'   => 'Jai Bhim Products Premium Wellness Range'
     ],
     [
         'image' => 'https://ministryofnuts.in/cdn/shop/files/SAVE_20251029_184601_45461320-5bb3-4b4c-a685-e097c25510ce_2100x.jpg?v=1761743999',
-        'alt'   => 'UrbanNutMix Special Offers Banner'
+        'alt'   => 'Jai Bhim Products Special Offers & MLM Opportunity'
     ],
     [
         'image' => 'https://ministryofnuts.in/cdn/shop/files/27-3-2025_website_banner_2100x.jpg?v=1743419467',
-        'alt'   => 'UrbanNutMix Premium Nuts Assortment'
+        'alt'   => 'Jai Bhim Products Premium Products Assortment'
     ]
 ];
 ?>

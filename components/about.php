@@ -1,11 +1,11 @@
 <?php
 /**
- * UrbanNutMix – About Us Section Component
+ * Jai Bhim Products – About Us Section Component
  * Displays branding and mission statement alongside a creative illustration
  */
 ?>
 
-<section class="unm-about-section" aria-label="About UrbanNutMix">
+<section class="unm-about-section" aria-label="About Jai Bhim Products">
     <div class="unm-about-inner">
 
         <!-- Image Column -->
@@ -20,9 +20,9 @@
 
         <!-- Content Column -->
         <div class="unm-about-content-col">
-            <h2 class="unm-about-title">About UrbanNutMix</h2>
+            <h2 class="unm-about-title">About Jai Bhim Products Pvt. Ltd.</h2>
             <p class="unm-about-desc">
-                We're nuts about nutrition! Our envision is not only to redefine the art of snacking but also enriching their lives with nutrition and happiness by providing the finest quality products to our beloved consumers. We're your one stop destination for premium quality nuts, berries, seeds and dry fruits sourced from the best farms around the world.
+                Jai Bhim Products Pvt. Ltd. is a trusted name in the direct selling and wellness industry. We are committed to empowering individuals through high-quality health products and lucrative business opportunities. Our mission is to promote wellness, financial independence, and community growth through our innovative MLM plans and premium product range including dry fruits, nuts, health supplements, and organic wellness products.
             </p>
         </div>
 

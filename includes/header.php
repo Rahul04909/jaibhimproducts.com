@@ -1,9 +1,9 @@
 <?php
 /**
- * UrbanNutMix - Interactive & Mobile Responsive Header Component
+ * Jai Bhim Products – Interactive & Mobile Responsive Header Component
  */
 
-// Calculate base URL dynamically to handle subfolders (e.g. localhost/urbannutmix.in/)
+// Calculate base URL dynamically to handle subfolders (e.g. localhost/jaibhimproducts.com/)
 $protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || $_SERVER['SERVER_PORT'] == 443) ? "https://" : "http://";
 $domain = $_SERVER['HTTP_HOST'];
 
@@ -37,9 +37,9 @@ $current_page = basename($_SERVER['PHP_SELF']);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="UrbanNutMix - Premium quality dry fruits, nuts, berries, seeds, and healthy gift hampers delivered directly to your doorstep.">
-    <meta name="keywords" content="dry fruits, nuts, almonds, cashews, pistachios, healthy snacks, gifting, diwali gifting, UrbanNutMix">
-    <title><?php echo isset($page_title) ? $page_title . " | UrbanNutMix" : "UrbanNutMix | Premium Dry Fruits & Nuts"; ?></title>
+    <meta name="description" content="Jai Bhim Products Pvt. Ltd. – Premium quality dry fruits, nuts, health supplements, and MLM business opportunity. Join India's leading direct selling company for wellness products.">
+    <meta name="keywords" content="Jai Bhim Products, MLM plans, direct selling, dry fruits, nuts, health supplements, business opportunity, distributor join, wellness products">
+    <title><?php echo isset($page_title) ? $page_title . " | Jai Bhim Products" : "Jai Bhim Products Pvt. Ltd. | Premium Wellness & MLM Opportunity"; ?></title>
     
     <!-- Favicon link -->
     <link rel="icon" type="image/png" href="<?php echo BASE_URL; ?>favicon.png">
@@ -60,21 +60,21 @@ $current_page = basename($_SERVER['PHP_SELF']);
 <div class="unm-header-wrapper">
     <!-- TOPBAR -->
     <div class="unm-topbar">
-        A Website Powerd By Mineib Creative Technology
+        Jai Bhim Products Pvt. Ltd. – Empowering Lives Through Wellness & Opportunity
     </div>
 
     <!-- MAIN HEADER -->
     <header class="unm-main-header" id="unmHeader">
         <div class="unm-container">
             <!-- LOGO -->
-            <a href="<?php echo BASE_URL; ?>index.php" class="unm-logo-link" aria-label="UrbanNutMix Home">
-                <img src="<?php echo BASE_URL; ?>assets/images/logo-bg.jpg" alt="UrbanNutMix Logo" class="unm-logo-img">
+            <a href="<?php echo BASE_URL; ?>index.php" class="unm-logo-link" aria-label="Jai Bhim Products Home">
+                <img src="<?php echo BASE_URL; ?>assets/images/logo.png" alt="Jai Bhim Products Pvt. Ltd. Logo" class="unm-logo-img">
             </a>
 
             <!-- MOBILE INLINE SEARCH BAR (Always visible in mobile header) -->
             <div class="unm-header-search-bar-inline">
                 <form action="<?php echo BASE_URL; ?>shop.php" method="GET" class="unm-search-form-inline">
-                    <input type="text" name="search" placeholder="Search dry fruits, nuts..." class="unm-search-input-field-inline" autocomplete="off">
+                    <input type="text" name="search" placeholder="Search products, MLM plans..." class="unm-search-input-field-inline" autocomplete="off">
                     <button type="submit" class="unm-search-submit-btn-inline" aria-label="Search">
                         <svg class="unm-search-submit-icon-inline" viewBox="0 0 24 24">
                             <circle cx="11" cy="11" r="8"></circle>
@@ -94,13 +94,13 @@ $current_page = basename($_SERVER['PHP_SELF']);
                         <a href="<?php echo BASE_URL; ?>shop.php" class="unm-nav-link <?php echo ($current_page == 'shop.php') ? 'active' : ''; ?>">Shop</a>
                     </li>
                     <li class="unm-nav-item">
-                        <a href="<?php echo BASE_URL; ?>partner.php" class="unm-nav-link <?php echo ($current_page == 'partner.php') ? 'active' : ''; ?>">Become a Partner</a>
+                        <a href="<?php echo BASE_URL; ?>pages/join-as-distributor.php" class="unm-nav-link <?php echo ($current_page == 'join-as-distributor.php') ? 'active' : ''; ?>">Join as Distributor</a>
+                    </li>
+                    <li class="unm-nav-item">
+                        <a href="<?php echo BASE_URL; ?>plans.php" class="unm-nav-link <?php echo ($current_page == 'plans.php') ? 'active' : ''; ?>">MLM Plans</a>
                     </li>
                     <li class="unm-nav-item">
                         <a href="<?php echo BASE_URL; ?>blogs.php" class="unm-nav-link <?php echo ($current_page == 'blogs.php') ? 'active' : ''; ?>">Blogs</a>
-                    </li>
-                    <li class="unm-nav-item">
-                        <a href="<?php echo BASE_URL; ?>diwali-gifting.php" class="unm-nav-link <?php echo ($current_page == 'diwali-gifting.php') ? 'active' : ''; ?>">Diwali Gifting</a>
                     </li>
                 </ul>
             </nav>
@@ -157,7 +157,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
                 </div>
                 <div class="unm-drawer-user-info">
                     <span class="unm-user-welcome">Welcome to</span>
-                    <span class="unm-user-brand">UrbanNutMix</span>
+                    <span class="unm-user-brand">Jai Bhim Products</span>
                 </div>
             </div>
             <button class="unm-drawer-close" id="unmDrawerClose" aria-label="Close Menu">
@@ -194,7 +194,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
                 </a>
             </li>
             <li class="unm-mobile-item">
-                <a href="<?php echo BASE_URL; ?>partner.php" class="unm-mobile-link <?php echo ($current_page == 'partner.php') ? 'active' : ''; ?>">
+                <a href="<?php echo BASE_URL; ?>pages/join-as-distributor.php" class="unm-mobile-link <?php echo ($current_page == 'join-as-distributor.php') ? 'active' : ''; ?>">
                     <span class="unm-mobile-link-content">
                         <svg class="unm-drawer-icon" viewBox="0 0 24 24">
                             <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
@@ -202,7 +202,21 @@ $current_page = basename($_SERVER['PHP_SELF']);
                             <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
                             <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                         </svg>
-                        Become a Partner
+                        Join as Distributor
+                    </span>
+                </a>
+            </li>
+            <li class="unm-mobile-item">
+                <a href="<?php echo BASE_URL; ?>plans.php" class="unm-mobile-link <?php echo ($current_page == 'plans.php') ? 'active' : ''; ?>">
+                    <span class="unm-mobile-link-content">
+                        <svg class="unm-drawer-icon" viewBox="0 0 24 24">
+                            <polyline points="20 12 20 22 4 22 4 12"></polyline>
+                            <rect x="2" y="7" width="20" height="5"></rect>
+                            <line x1="12" y1="22" x2="12" y2="7"></line>
+                            <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+                            <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+                        </svg>
+                        MLM Plans
                     </span>
                 </a>
             </li>
@@ -214,20 +228,6 @@ $current_page = basename($_SERVER['PHP_SELF']);
                             <polyline points="22,6 12,13 2,6"></polyline>
                         </svg>
                         Blogs &amp; Articles
-                    </span>
-                </a>
-            </li>
-            <li class="unm-mobile-item">
-                <a href="<?php echo BASE_URL; ?>diwali-gifting.php" class="unm-mobile-link <?php echo ($current_page == 'diwali-gifting.php') ? 'active' : ''; ?>">
-                    <span class="unm-mobile-link-content">
-                        <svg class="unm-drawer-icon" viewBox="0 0 24 24">
-                            <polyline points="20 12 20 22 4 22 4 12"></polyline>
-                            <rect x="2" y="7" width="20" height="5"></rect>
-                            <line x1="12" y1="22" x2="12" y2="7"></line>
-                            <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
-                            <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
-                        </svg>
-                        Diwali Gifting
                     </span>
                 </a>
             </li>
@@ -243,12 +243,12 @@ $current_page = basename($_SERVER['PHP_SELF']);
                     </svg>
                     +91 98765 43210
                 </a>
-                <a href="mailto:support@urbannutmix.in" class="unm-contact-item-link">
+                    <a href="mailto:info@jaibhimproducts.com" class="unm-contact-item-link">
                     <svg viewBox="0 0 24 24" width="14" height="14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                         <polyline points="22,6 12,13 2,6"></polyline>
                     </svg>
-                    support@urbannutmix.in
+                    info@jaibhimproducts.com
                 </a>
             </div>
         </div>
@@ -262,7 +262,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
                     <circle cx="11" cy="11" r="8"></circle>
                     <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
                 </svg>
-                <input type="text" name="search" placeholder="Search premium dry fruits, nuts, gift boxes..." class="unm-search-input" id="unmSearchInput" autocomplete="off">
+                <input type="text" name="search" placeholder="Search products, MLM plans, wellness..." class="unm-search-input" id="unmSearchInput" autocomplete="off">
             </form>
             <button class="unm-search-close" id="unmSearchClose" aria-label="Close Search">
                 <svg class="unm-action-icon" viewBox="0 0 24 24">

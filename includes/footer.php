@@ -1,6 +1,6 @@
 <?php
 /**
- * UrbanNutMix – Professional Footer Component
+ * Jai Bhim Products – Professional Footer Component
  */
 ?>
 <footer class="unm-footer" role="contentinfo">
@@ -23,10 +23,10 @@
 
             <!-- Logo -->
             <div class="unm-footer-logo-wrap">
-                <a href="<?php echo defined('BASE_URL') ? BASE_URL : '/'; ?>index.php" aria-label="UrbanNutMix Home">
+                <a href="<?php echo defined('BASE_URL') ? BASE_URL : '/'; ?>index.php" aria-label="Jai Bhim Products Home">
                     <img
-                        src="<?php echo defined('BASE_URL') ? BASE_URL : '/'; ?>assets/images/logo-bg.jpg"
-                        alt="UrbanNutMix Logo"
+                        src="<?php echo defined('BASE_URL') ? BASE_URL : '/'; ?>assets/images/logo.png"
+                        alt="Jai Bhim Products Pvt. Ltd. Logo"
                         class="unm-footer-logo-img"
                         loading="lazy"
                     >
@@ -56,7 +56,7 @@
                         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                         <polyline points="22,6 12,13 2,6"></polyline>
                     </svg>
-                    <a href="mailto:support@urbannutmix.in">support@urbannutmix.in</a>
+                    <a href="mailto:info@jaibhimproducts.com">info@jaibhimproducts.com</a>
                 </li>
             </ul>
 
@@ -92,11 +92,11 @@
                 <h3 class="unm-footer-col-heading">Quick Links</h3>
                 <ul class="unm-footer-col-list">
                     <li><a href="#">Shop</a></li>
-                    <li><a href="#">Blogs</a></li>
-                    <li><a href="#">Diwali Gifting</a></li>
+                    <li><a href="#">MLM Plans</a></li>
+                    <li><a href="pages/join-as-distributor.php">Join as Distributor</a></li>
                     <li><a href="#">Bulk Order</a></li>
-                    <li><a href="#">Become a Partner</a></li>
-                    <li><a href="#">Gift Hampers</a></li>
+                    <li><a href="#">Blogs</a></li>
+                    <li><a href="#">Track Order</a></li>
                 </ul>
             </div>
 
@@ -169,16 +169,11 @@
     <!-- ── 5. COPYRIGHT BAR ──────────────────────────────────── -->
     <div class="unm-footer-copyright">
         <div class="unm-footer-copyright-inner">
-            <p>Copyright &copy; <?php echo date('Y'); ?> UrbanNutMix. All Rights Reserved.</p>
+            <p>Copyright &copy; <?php echo date('Y'); ?> Jai Bhim Products Pvt. Ltd. All Rights Reserved.</p>
             <p>
                 <strong>Important Notice:</strong>
-                urbannutmix.in is the ONLY official website of UrbanNutMix. Please avoid buying from any other imposter websites.
-                We are also available on trusted e-commerce sites:
-                <a href="#" target="_blank">Amazon</a>,
-                <a href="#" target="_blank">Flipkart</a>,
-                <a href="#" target="_blank">Jiomart</a>,
-                <a href="#" target="_blank">Zepto</a>,
-                <a href="#" target="_blank">Blinkit</a> &amp; more.
+                jaibhimproducts.com is the ONLY official website of Jai Bhim Products Pvt. Ltd. Please avoid dealing with any unauthorized sources.
+                For authentic products and business opportunities, connect with our authorized distributors.
             </p>
         </div>
     </div>

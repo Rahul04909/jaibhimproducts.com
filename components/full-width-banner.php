@@ -1,6 +1,6 @@
 <?php
 /**
- * UrbanNutMix – Full Width Promo Banner Component
+ * Jai Bhim Products – Full Width Promo Banner Component
  * Displays a single high-impact widescreen category banner
  */
 

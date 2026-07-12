@@ -1,10 +1,10 @@
 <?php
 /**
- * UrbanNutMix - Home Page
+ * Jai Bhim Products Pvt. Ltd. - Home Page
  */
 
 // Define page title
-$page_title = "Premium Dry Fruits & Nuts";
+$page_title = "Premium Wellness Products & MLM Business Opportunity";
 
 // Include the interactive header
 include_once 'includes/header.php';

@@ -1,6 +1,6 @@
 <?php
 /**
- * UrbanNutMix – Multi-Category Product Sections Component
+ * Jai Bhim Products – Multi-Category Product Sections Component
  * Renders Panchmeva / Exotic / Classic / Flavored sections
  */
 

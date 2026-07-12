@@ -1,6 +1,6 @@
 <?php
 /**
- * UrbanNutMix – Grid Banner Display Component
+ * Jai Bhim Products – Grid Banner Display Component
  * Renders a 2x2 responsive layout of visual category cards
  */
 
